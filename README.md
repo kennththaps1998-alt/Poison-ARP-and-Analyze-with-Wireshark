@@ -26,7 +26,7 @@ A hacker would use ARP-Poisoning to position themselves as a "Man-in-the-middle"
 * As an analyst with an eye of attention to details, Wireshark under the OSI layer 3 warns the (network analyst/network administrator) of this conflict that is happening that needs this IP address to be investigated or to be immediate Containment 
 <img width="3069" height="1748" alt="image" src="https://github.com/user-attachments/assets/ab219df3-0534-44a6-be75-084dc7d2f2f9" />
 
-##📖📝 Lesson learned
+## 📖📝 Lesson learned
 * ARP is the stateless protocol that lacks authentication, meaning that every device in a network will trust any ARP reply they receive
 * Sometimes for ARP Poison to happen the hacker/attacker will want to intercept the traffic for credential harvesting, session cookies, session hijacking for protocols like port 80 that leaves everything in plaintext 
 * 💡💡 if I were to solve this problem, I would perform "Port Security" that limits how many MAC addresses a switch port can learn and Focus strong on VLAN segmentation to shrink the broadcast domains so a poisoned segment cant reach the whole network
